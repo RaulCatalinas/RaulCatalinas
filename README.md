@@ -39,21 +39,20 @@ I am actively training in **application development**, with a strong focus on **
 
 ## ⭐ Featured Projects
 
+### [Cakeday](https://github.com/RaulCatalinas/README-Builder)
+Birthday reminder app that notifies you and opens WhatsApp with a pre-filled message.
+
+**Technologies:** Jetpack Compose, Kotlin  
+**Status:** In development
+
+---
+
 ### [EasyViewer](https://github.com/RaulCatalinas/EasyViewer)
 A user-friendly desktop application for downloading videos from YouTube.  
 **Key feature:** Fast video downloads with a one-click interface.
 
 **Technologies:** Flutter, Dart  
 **Status:** Available
-
----
-
-### [README-Builder](https://github.com/RaulCatalinas/README-Builder)
-A simple tool to generate professional README files using a form-based interface.  
-**Key feature:** Quickly create polished READMEs without manual formatting.
-
-**Technologies:** Flutter, Dart  
-**Status:** In development
 
 ---
 
