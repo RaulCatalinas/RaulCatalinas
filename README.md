@@ -39,7 +39,7 @@ I am actively training in **application development**, with a strong focus on **
 
 ## ⭐ Featured Projects
 
-### [Cakeday](https://github.com/RaulCatalinas/README-Builder)
+### [Cakeday](https://github.com/RaulCatalinas/Cakeday)
 Birthday reminder app that notifies you and opens WhatsApp with a pre-filled message.
 
 **Technologies:** Jetpack Compose, Kotlin  
